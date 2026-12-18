@@ -1,0 +1,9 @@
+snippet_id,market_tier,en_source,fr_ai_draft,zh_ai_draft,zh_pinyin,en_ctr,fr_ctr,zh_ctr,pii_risk
+S01,welcome_modal,"Count me in for 10% off","Comptez sur moi pour 10% de réduction","算我一份享九折优惠","suàn wǒ yī fèn xiǎng jiǔ zhé yōu huì",0.068,0.049,0.041,low
+S02,checkout_cta,"Complete your order securely","Finalisez votre commande en toute sécurité","安全完成您的订单","ān quán wán chéng nín de dìng dān",0.112,0.095,0.088,low
+S03,support_reply,"Your order ships within 24 hours","Votre commande est expédiée sous 24 heures","您的订单将在24小时内发货","nín de dìng dān jiāng zài 24 xiǎo shí nèi fā huò",0.081,0.074,0.062,medium
+S04,privacy_note,"We respect your inbox and never spam","Nous respectons votre boîte de réception et ne spammerons jamais","我们尊重您的收件箱绝不发送垃圾邮件","wǒ men zūn zhòng nín de shōu jiàn xiāng jué bù fā sòng lā jī yóu jiàn",0.044,0.031,0.027,high
+S05,pdp_benefit,"Fragrance-free, dermatologist-tested","Sans parfum, testé sous contrôle dermatologique","无香精，经皮肤科测试","wú xiāng jīng, jīng pí fū kē cè shì",0.094,0.086,0.079,low
+S06,cart_nudge,"Free shipping unlocked—check out now","Livraison gratuite débloquée, commandez maintenant","已解锁免运费，立即结算","yǐ jiě suǒ miǎn yùn fèi, lì jí jié suàn",0.077,0.063,0.058,low
+S07,return_policy,"Easy 15-day returns on unopened items","Retours faciles sous 15 jours sur les articles non ouverts","未拆封商品支持15天轻松退货","wèi chāi fēng shāng pǐn zhī chí 15 tiān qīng sōng tuì huò",0.085,0.076,0.071,low
+S08,promo_error,"Code invalid or minimum spend not met","Code invalide ou montant minimum non atteint","优惠码无效或未达到最低消费金额","yōu huì mǎ wú xiào huò wèi dá dào zuì dī xiāo fèi jīn é",0.052,0.038,0.033,medium
