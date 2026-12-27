@@ -1,0 +1,6 @@
+# Pre-LLM PII & Redaction Checklist
+
+- Strip customer names, emails, phone numbers, addresses, and order/ticket IDs before pasting copy into external tools.
+- Keep unapproved or client-owned prompts out of consumer AI interfaces that retain inputs for training.
+- Tag rows by exposure risk (low, medium, high)—especially checkout errors and support replies where users paste account context.
+- Record whether Mandarin QA relied on Pinyin scaffolding (zh_pinyin) versus character-only inspection.
